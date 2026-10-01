@@ -2,11 +2,18 @@
 *.png
 *.jpeg
 *.docx
+*.csv
 
 *.elf
+*.bin
 *.hex
 *.o
 *.lst
 *.map
+*.UF2
+*.ld
+
+
 
 *KiCAD/
+include/
