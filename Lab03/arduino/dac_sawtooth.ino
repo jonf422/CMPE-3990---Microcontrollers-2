@@ -20,7 +20,7 @@ void setup() {
 }
 
 void loop() {
-  // put your main code here, to run repeatedly:
+  
   digitalWrite(TRIG_PIN, HIGH);
   digitalWrite(TRIG_PIN, LOW);
   for (int i=0; i<dac_max; i++){

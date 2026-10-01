@@ -17,7 +17,7 @@ void setup() {
 }
 
 void loop() {
-  // put your main code here, to run repeatedly:
+  
   uint16_t time = micros();
   uint16_t vals[2000];
   uint16_t time_vals[2000];
