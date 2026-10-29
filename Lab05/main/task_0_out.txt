@@ -1,0 +1,7 @@
+11:57:22.209 -> Chip model:    ESP32-D0WD-V3
+11:57:22.209 -> Revision:      301
+11:57:22.209 -> Cores:         2
+11:57:22.245 -> CPU freq:      240 MHz
+11:57:22.245 -> Flash size:    4 MB
+11:57:22.245 -> PSRAM size:    0 bytes
+11:57:22.245 -> MAC address:   28:05:A5:2F:31:CC
