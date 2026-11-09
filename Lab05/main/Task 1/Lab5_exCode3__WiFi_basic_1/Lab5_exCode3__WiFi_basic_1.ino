@@ -31,7 +31,7 @@
 #include "WiFi.h"
 #include "ESPAsyncWebServer.h"
 // Set access point network credentials
-const char* ssid = "jon_ap_this_lab_blows";
+const char* ssid = "jon-cmpe-3990-lab5";
 const char* password = "123456789";
 // Create AsyncWebServer object on port 80
 AsyncWebServer server(80);

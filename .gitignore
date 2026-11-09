@@ -1,8 +1,8 @@
-*.pdf
 *.png
 *.jpeg
 *.docx
 *.csv
+*.zip
 
 *.elf
 *.bin
