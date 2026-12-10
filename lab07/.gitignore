@@ -1,0 +1,14 @@
+# Lab 7 demo: files Git should never track
+
+# Your WiFi name and password (never commit this)
+pico_client/include/secrets.h
+
+# PlatformIO build output
+pico_client/.pio/
+
+# Python virtual environment and cache
+flask_server/.venv/
+__pycache__/
+
+# Editor settings
+.vscode/
